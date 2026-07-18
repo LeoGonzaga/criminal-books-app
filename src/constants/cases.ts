@@ -1,0 +1,218 @@
+export const CASES = [
+  {
+    id: "case_001",
+    bookId: "book_001",
+    caseNumber: "001",
+    title: "Onde Está Daisy Mason?",
+
+    location: "Pequena cidade inglesa durante uma festa de verão.",
+    missingPerson: "Menina de 8 anos.",
+    lastRecord: "Vista brincando no jardim da casa.",
+    incident: [
+      "Durante uma festa com dezenas de convidados, uma criança desaparece sem deixar rastros.",
+      "A família afirma que tudo aconteceu em poucos minutos.",
+      "Depoimentos conflitantes dificultam a investigação.",
+      "Quanto mais o caso avança, menos inocentes parecem os envolvidos.",
+    ],
+    keyPoints: [
+      "Festa familiar.",
+      "Menina desaparecida.",
+      "Investigação policial.",
+      "Segredos familiares.",
+    ],
+  },
+  {
+    id: "case_002",
+    bookId: "book_002",
+    caseNumber: "002",
+    title: "E Não Sobrou Nenhum",
+
+    location: "Ilha isolada.",
+    missingPerson: "Não há desaparecidos.",
+    lastRecord: "Grupo chegou para um fim de semana.",
+    incident: [
+      "Dez desconhecidos recebem um convite para uma ilha particular.",
+      "Pouco depois, mortes começam a acontecer uma após outra.",
+      "Não existe possibilidade de fuga.",
+      "O responsável parece estar entre os próprios convidados.",
+    ],
+    keyPoints: [
+      "Ilha isolada.",
+      "Convidados desconhecidos.",
+      "Mortes sucessivas.",
+      "Sem comunicação externa.",
+    ],
+  },
+  {
+    id: "case_003",
+    bookId: "book_003",
+    caseNumber: "003",
+    title: "Nunca Minta",
+
+    location: "Mansão Blackwood.",
+    missingPerson: "Psiquiatra renomada.",
+    lastRecord: "Há vários anos.",
+    incident: [
+      "Um casal fica preso em uma mansão após uma tempestade.",
+      "No imóvel encontram gravações antigas.",
+      "As fitas revelam segredos perturbadores.",
+      "Quanto mais escutam, mais perigoso o local parece se tornar.",
+    ],
+    keyPoints: [
+      "Nevasca.",
+      "Mansão.",
+      "Fitas de áudio.",
+      "Psiquiatra desaparecida.",
+    ],
+  },
+  {
+    id: "case_004",
+    bookId: "book_004",
+    caseNumber: "004",
+    title: "A Verdade Sobre o Caso Harry Quebert",
+
+    location: "Cidade costeira dos Estados Unidos.",
+    missingPerson: "Adolescente desaparecida há décadas.",
+    lastRecord: "Vista pela última vez com um homem adulto.",
+    incident: [
+      "Restos mortais são encontrados muitos anos depois.",
+      "O principal suspeito é um escritor famoso.",
+      "Um jovem autor inicia sua própria investigação.",
+      "A verdade parece muito diferente da versão oficial.",
+    ],
+    keyPoints: [
+      "Escritor famoso.",
+      "Crime antigo.",
+      "Investigação independente.",
+      "Manuscritos.",
+    ],
+  },
+  {
+    id: "case_005",
+    bookId: "book_005",
+    caseNumber: "005",
+    title: "A Paciente Silenciosa",
+
+    location: "Hospital psiquiátrico.",
+    missingPerson: "Nenhum.",
+    lastRecord: "Após um homicídio.",
+    incident: [
+      "Uma artista é acusada de assassinar o marido.",
+      "Após o crime, ela nunca mais fala.",
+      "Um psicoterapeuta tenta descobrir a verdade.",
+      "Cada sessão revela novos mistérios.",
+    ],
+    keyPoints: [
+      "Silêncio absoluto.",
+      "Hospital psiquiátrico.",
+      "Psicoterapeuta.",
+      "Crime conjugal.",
+    ],
+  },
+  {
+    id: "case_006",
+    bookId: "book_006",
+    caseNumber: "006",
+    title: "Verity",
+
+    location: "Residência de uma escritora.",
+    missingPerson: "Nenhum.",
+    lastRecord: "Autora afastada após acidente.",
+    incident: [
+      "Uma escritora é contratada para concluir uma série de livros.",
+      "Enquanto pesquisa a casa, encontra um manuscrito escondido.",
+      "O documento apresenta acontecimentos perturbadores.",
+      "Nada parece ser exatamente o que aparenta.",
+    ],
+    keyPoints: [
+      "Manuscrito secreto.",
+      "Escritora famosa.",
+      "Acidente.",
+      "Família misteriosa.",
+    ],
+  },
+
+  {
+    id: "case_007",
+    bookId: "book_007",
+    caseNumber: "007",
+    title: "Jantar Secreto",
+
+    location: "Rio de Janeiro.",
+    missingPerson: "Diversas vítimas.",
+    lastRecord: "Convidados para jantares exclusivos.",
+    incident: [
+      "Quatro amigos enfrentam dificuldades financeiras.",
+      "Uma ideia aparentemente lucrativa muda suas vidas.",
+      "Eventos secretos passam a atrair pessoas influentes.",
+      "O número de desaparecimentos aumenta.",
+    ],
+    keyPoints: [
+      "Jantares exclusivos.",
+      "Grupo de amigos.",
+      "Dinheiro.",
+      "Desaparecimentos.",
+    ],
+  },
+  {
+    id: "case_008",
+    bookId: "book_008",
+    caseNumber: "008",
+    title: "A Empregada",
+
+    location: "Casa de uma família rica.",
+    missingPerson: "Nenhum.",
+    lastRecord: "Nova funcionária contratada.",
+    incident: [
+      "Uma mulher aceita trabalhar como empregada doméstica.",
+      "A rotina da casa parece perfeita.",
+      "Com o tempo, comportamentos estranhos despertam suspeitas.",
+      "Os moradores escondem muito mais do que aparentam.",
+    ],
+    keyPoints: ["Empregada.", "Família rica.", "Quarto trancado.", "Segredos."],
+  },
+  {
+    id: "case_009",
+    bookId: "book_009",
+    caseNumber: "009",
+    title: "Garota Exemplar",
+
+    location: "Missouri.",
+    missingPerson: "Esposa desaparecida.",
+    lastRecord: "Aniversário de casamento.",
+    incident: [
+      "Uma mulher desaparece sem deixar explicações.",
+      "O marido rapidamente se torna suspeito.",
+      "A cobertura da imprensa influencia toda a investigação.",
+      "Novas evidências mudam constantemente o rumo do caso.",
+    ],
+    keyPoints: [
+      "Casamento.",
+      "Desaparecimento.",
+      "Mídia.",
+      "Investigação policial.",
+    ],
+  },
+  {
+    id: "case_010",
+    bookId: "book_010",
+    caseNumber: "010",
+    title: "Bom Dia, Verônica",
+
+    location: "Delegacia de São Paulo.",
+    missingPerson: "Diversas mulheres.",
+    lastRecord: "Denúncias ignoradas.",
+    incident: [
+      "Uma escrivã começa a investigar casos aparentemente sem ligação.",
+      "As pistas revelam um criminoso extremamente perigoso.",
+      "A investigação enfrenta resistência interna.",
+      "Quanto mais perto da verdade, maior o risco.",
+    ],
+    keyPoints: [
+      "Polícia.",
+      "Mulheres desaparecidas.",
+      "Serial killer.",
+      "Corrupção.",
+    ],
+  },
+];
